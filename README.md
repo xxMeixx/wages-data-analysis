@@ -37,11 +37,6 @@ This project focuses on the preprocessing and visualization of wage-related data
 - Matplotlib
 - Scikit-learn (for preprocessing)
 
-## 📁 Files
-
-- `Wage.csv` — Raw dataset used in the project
-- `preprocessing & visualization.ipynb` — Jupyter Notebook containing the full code for cleaning and visualizing the data
-
 ## 📈 Outcome
 
 This analysis provides a solid foundation for understanding wage distribution trends and identifying key features that affect income levels. The cleaned dataset can be used in further statistical modeling or machine learning applications.
